@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting</title>
-<meta name="description" content="AgriPriceSeries: a benchmark of deep and zero-shot foundation models for crop price forecasting on Indian APMC mandi data, 2014 to 2025.">
+<title>Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Interventions</title>
+<meta name="description" content="A benchmark of conventional, deep learning and zero-shot time-series foundation models for crop price forecasting and market interventions on Indian APMC data, 2014 to 2025.">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -12,15 +12,15 @@
 
 <a class="back" href="../">Kodur Sai Vinay Sathvik</a>
 
-<h1>Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting</h1>
+<h1>Benchmarking Deep and Foundation Models for Agricultural Crop Price Forecasting and Market Interventions</h1>
 <p class="authors">Geetha Charan, <span class="me">Kodur Sai Vinay Sathvik</span>, Manojkumar Patil, V. Priyanka, Rohit P Suresh, Samip Poudel, Piyush Kumar, PVL Gayathri, Mayank Ratan Bhardwaj, Y. Narahari</p>
 <p class="role">Indian Institute of Science and Plaksha University. Under review, Transactions on Machine Learning Research (TMLR).</p>
-<p class="tags"><span class="pending">arXiv (coming soon)</span><a href="https://github.com/KSVinaySathvik/AgriPriceSeries-Benchmark">Code</a></p>
+<p class="tags"><a href="https://arxiv.org/abs/2612.05503">arXiv</a><a href="https://github.com/KSVinaySathvik/AgriPriceSeries-Benchmark">Code</a></p>
 
 <h2>Abstract</h2>
-<p class="abstract">Crop prices in India are highly volatile, and accurate multi-horizon forecasts can help farmers time their harvest and sales while giving policymakers the lead time needed for market interventions. Two obstacles limit progress: APMC mandi price records suffer from prolonged gaps, extreme outliers and inconsistent market coverage, and it remains unclear whether deep learning architectures that perform well on canonical benchmarks suit the volatile, non-stationary dynamics of agricultural prices. We address both. We build a preprocessing pipeline for APMC mandi records covering variety harmonization, imputation and outlier detection, and release the resulting dataset, AgriPriceSeries, spanning 20 crop&ndash;state combinations across 10 crops from 2014 to 2025. Since the main drivers of prices, such as interstate movement and trader behavior, are not recorded in quantitative form, we use historical prices as the sole input and benchmark trained deep learning architectures, zero-shot time series foundation models and classical baselines at horizons from 7 to 120 days. Zero-shot foundation models, led by Toto 2.0, are the most accurate family at every horizon, with the largest margins for volatile crops such as onion, potato and tomato, indicating that large-scale pretraining outperforms training on a decade of sparse, heavily imputed price history. Two case studies, the October 2024 tomato price spike at Kolar and the 2025 maize price crash in Karnataka, show that price-only forecasts can signal major price movements in advance, about three weeks before the tomato intervention and about ten weeks before maize procurement was requested, but underestimate the magnitude and timing of abrupt changes.</p>
+<p class="abstract">Worldwide, prices of agricultural crops display varying levels of volatility. Especially crops like tomato and onion exhibit high levels of volatility. The prices often change sharply, making it difficult for farmers to decide when to sell and for governments to plan market interventions. We look at this global problem from an Indian perspective. We compare three groups of price-forecasting methods: conventional models, deep learning models, and time-series foundation models. The models are evaluated at five forecasting horizons, ranging from 7 to 120 days, using historical prices as their input. Overall, we find that zero-shot foundation models perform best, with Toto 2.0 showing particularly strong results. Two illustrative case studies (a) tomato prices in Kolar market in 2024 and (b) maize prices in Karnataka in 2025 clearly show how the forecasts may provide early warning of major price movements and provide valuable inputs for policy intelligence and market interventions. However, we observe that price-only models do not reliably capture the full size and timing of sudden changes. The other key contribution of this paper is to develop a data-cleaning and preparation process for daily Agricultural Produce Market Committee (APMC) prices in India, and we construct a dataset covering 10 crops and 20 crop-state combinations from 2014 to 2025. Our study establishes a benchmark for agricultural price forecasting and highlights the need to incorporate additional information, including weather, production, arrivals, trade, and other market-specific factors.</p>
 
-<footer>Last updated November 2026.</footer>
+<footer>Last updated December 2026.</footer>
 
 </main>
 </body>
